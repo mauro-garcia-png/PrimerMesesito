@@ -5,21 +5,21 @@
 const storyData = [
     {
         // Diapositiva 1
-        img: "historia1.png",  // Nombre de tu primera imagen
+        img: "historia1.webp",  // Nombre de tu primera imagen
         text: "Había una vez un hermoso caballero (yo), el cual había sido encerrado por el malvado científico Cantos en la torre más alta de FIEC, su plan era hacerlo repetir una y mil veces Dibujo, haciéndolo pagar 2da matrícula y dejándolo en bancarrota"
     },
     {
         // Diapositiva 2
-        img: "historia2.png", // Nombre de tu segunda imagen
+        img: "historia2.webp", // Nombre de tu segunda imagen
         text: "Pero el malvado científico Cantos no contaba con la astucia de la Doncella Dana, que valientemente trepó la torre y le dijo \"Déjalo mmv\", a lo que Cantos respondió \"Termina con él Dana, tú y yo podemos ser muy felices\" pero Dana sabía que su corazón le pertenecía a Mauro, además ella sabía que Mauro era ampliamente más atractivo que Cantos"
     },
     {
         // Diapositiva 3 (La última antes de jugar)
-        img: "historia3.png", // Nombre de tu tercera imagen
+        img: "historia3.webp", // Nombre de tu tercera imagen
         text: "\" JAMÁS \" dijo Dana, a lo que Cantos respondió \" Ok... Si así lo quieres, tienes que responderme estas 60 preguntas sobre ustedes dos, si respondes todas bien lo dejo libre, esto depende de ti\""
     },
     {
-        img:"historia4.png",
+        img:"historia4.webp",
         text: "¿Podrá la Doncella Dana responder las 60 preguntas correctamente y salvar al Jóven Mauro? (son 7 preguntas chill)"
     }
     // Puedes añadir más pasos si quieres {}
