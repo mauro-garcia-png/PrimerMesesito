@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión: Rescate Pixelado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+    
+    <div id="story-screen" class="pixel-card animate-slide-up">
+        <h1><span class="pixel-heart">♥</span> ¡EL TONTOTE EN APUROS! <span class="pixel-heart">♥</span></h1>
+        
+        <div class="pixel-image-frame">
+            <img id="story-img" src="" alt="Imagen pixelada">
+        </div>
+        
+        <div class="text-box">
+            <p id="story-caption" class="typewriter-text">Cargando cartucho...</p>
+        </div>
+        
+        <div class="button-area">
+            <button class="pixel-btn" id="next-story-btn">SIGUIENTE ▶</button>
+        </div>
+    </div>
+
+    <div id="quiz-screen" class="pixel-card hidden animate-slide-up">
+        <h2 id="question-text">LOADING...</h2>
+        <div id="options-container">
+            </div>
+    </div>
+
+    <div id="game-over" class="pixel-card hidden animate-slide-up">
+        <h2>💔 GAME OVER 💔</h2>
+        <div class="text-box">
+            <p>¡Respuesta incorrecta!</p>
+            <p>creí que me querías :( como yo sí te quiero te doy otra chance ajsja.</p>
+        </div>
+        <button class="pixel-btn" id="restart-btn">CONTINUE? (YES)</button>
+    </div>
+
+    <div id="success" class="pixel-card hidden animate-slide-up">
+        <h1>¡LO HICISTE!</h1>
+        <h2>NIVEL COMPLETADO</h2>
+        <div class="text-box">
+            <p>¡Me has salvado la vida amorsito, muchas gracias por este primer mesesito!</p>
+            <p>Espero que me aguantes muchos mesesitos más muuakk.</p>
+        </div>
+        
+        <a href="carta_final.pdf" download class="download-link">
+            [ DESCARGAR RECOMPENSA ]
+        </a>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
